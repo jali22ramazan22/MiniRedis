@@ -1,0 +1,7 @@
+build/
+
+.vscode/
+
+test.cpp
+a.out
+
